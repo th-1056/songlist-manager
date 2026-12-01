@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 由 _shared\scripts\init-project.ps1 添加（2026-12-01）
+.claude/settings.local.json
